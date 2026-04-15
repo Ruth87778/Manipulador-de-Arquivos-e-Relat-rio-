@@ -1,0 +1,23 @@
+Relatorio de vendas
+====================
+
+produto: Camiseta
+Quantidade vendida: 10
+ total Arrecadado: R$ 500.00
+
+
+produto: Calça
+Quantidade vendida: 8
+ total Arrecadado: R$ 640.00
+
+
+produto: Sapato
+Quantidade vendida: 2
+ total Arrecadado: R$ 400.00
+
+
+produto: Camisa
+Quantidade vendida: 4
+ total Arrecadado: R$ 200.00
+
+
